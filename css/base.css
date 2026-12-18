@@ -1,0 +1,17 @@
+/* Reset, fundo e tipografia */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; color-scheme: dark; }
+body {
+  min-height: 100vh; overflow-x: hidden; line-height: 1.6;
+  font-family: var(--texto); color: var(--marfim);
+  background: radial-gradient(ellipse 120% 700px at 50% 0, var(--merlot), var(--bordo)) var(--bordo) no-repeat;
+}
+main { position: relative; width: min(100% - 32px, 940px); margin: auto; text-align: center; }
+section { padding-top: var(--esp); }
+h1, h2, h3 { font-family: var(--titulo); line-height: 1.2; }
+h1 { font-size: clamp(2.8rem, 12vw, 6rem); }
+h2 { font-size: clamp(1.6rem, 6vw, 2.4rem); margin-bottom: 24px; }
+.script { font-family: var(--script); color: var(--ouro); font-size: 1.5rem; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }

@@ -1,0 +1,1 @@
+O pacote original não trouxe uma música. Coloque aqui musica.mp3 e preencha CONFIG.musica em js/config.js com ./assets/audio/musica.mp3.

@@ -1,0 +1,14 @@
+/* Paleta vinho, fontes e medidas */
+:root {
+  --bordo: #2A0810;
+  --merlot: #5C1224;
+  --rubi: #8C233C;
+  --marsala: #C96478;
+  --marfim: #FBF4F0;
+  --ouro: #E8B86D;
+  --titulo: Georgia, "Times New Roman", serif;
+  --script: "Palatino Linotype", "Book Antiqua", cursive;
+  --texto: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --raio: 22px;
+  --esp: clamp(56px, 9vw, 96px);
+}

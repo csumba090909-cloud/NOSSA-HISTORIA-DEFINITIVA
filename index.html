@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2A0810">
+  <meta name="description" content="Uma coleção de lembranças, promessas e pequenos segredos de Gabriel & Renatta.">
+  <meta name="robots" content="noindex">
+  <title>Nossa História em Vinho — Gabriel &amp; Renatta</title>
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/extras.css">
+  <link rel="stylesheet" href="./css/story.css">
+</head>
+<body class="bloqueado">
+  <div id="luzes" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Abertura: a música só é solicitada depois do gesto de desbloqueio. -->
+  <section class="entrada" id="entrada" aria-labelledby="entrada-titulo">
+    <div class="entrada-card">
+      <span class="entrada-selo" aria-hidden="true">G <span>♥</span> R</span>
+      <p class="eyebrow">um pequeno universo só nosso</p>
+      <h1 id="entrada-titulo">Nossa História</h1>
+      <p class="entrada-nomes">Gabriel <span>&amp;</span> Renatta</p>
+      <p class="entrada-frase">Algumas histórias merecem ser revisitadas devagar.</p>
+      <label for="senha-entrada">Uma data que mora na nossa memória</label>
+      <input id="senha-entrada" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Nossa senha" aria-describedby="senha-ajuda">
+      <small id="senha-ajuda">Uma pequena chave para abrir nossas lembranças.</small>
+      <p class="entrada-erro" id="entrada-erro" role="alert" hidden>Essa não é a nossa data. Tente mais uma vez. ♥</p>
+      <button class="btn btn-dourado" id="abrir-historia" type="button">Abrir Nossa História <span aria-hidden="true">→</span></button>
+      <span class="entrada-rodape">feito com carinho, em cada detalhe</span>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <a class="marca" href="#inicio" aria-label="Voltar ao início">G<span>♥</span>R</a>
+    <nav class="chips" aria-label="Navegação principal">
+      <a href="#tempo">Nosso tempo</a>
+      <a href="#linha-do-tempo">Memórias</a>
+      <a href="#polaroids">Fotos</a>
+      <a href="#surpresas">Surpresas</a>
+      <a href="#cinema">Cinema &amp; games</a>
+    </nav>
+    <button class="icone-coracao" id="coracao-secreto" type="button" aria-label="Um coração para guardar um segredo">♥</button>
+  </header>
+
+  <main id="inicio">
+    <div class="faixa-comemorativa" id="faixa-comemorativa" hidden aria-live="polite"></div>
+
+    <section class="hero reveal">
+      <p class="eyebrow">capítulo em andamento</p>
+      <h1>Nossa História <em>em Vinho</em></h1>
+      <p class="nomes" id="nomes">Gabriel &amp; Renatta</p>
+      <figure class="arco" id="capa"><img src="./assets/fotos/foto-01.jpg" alt="Gabriel e Renatta juntos" fetchpriority="high"></figure>
+      <p class="script hero-frase" id="frase">Cada segundo com você vira memória.</p>
+      <p class="hero-nota">Não é sobre contar o tempo. É sobre tudo o que fazemos caber nele.</p>
+      <a class="scroll-hint" href="#tempo">deslize para entrar na nossa história <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="reveal" id="tempo">
+      <div class="section-heading"><span>01 / o nosso relógio</span><h2>O tempo que escolheu ficar</h2><p>Do primeiro beijo ao dia em que viramos oficialmente “nós”.</p></div>
+      <div class="timers" id="timers"></div>
+      <div class="card marco">
+        <div class="marco-topo"><span>próximo capítulo especial</span><span aria-hidden="true">✦</span></div>
+        <p id="marco-texto"></p>
+        <progress id="marco-barra" max="1" value="0" aria-label="Caminho até o próximo mesversário"></progress>
+        <p class="aniversario" id="aniversario-texto"></p>
+      </div>
+    </section>
+
+    <section class="reveal" id="linha-do-tempo">
+      <div class="section-heading"><span>02 / por onde tudo passou</span><h2>Pequenos começos, grandes capítulos</h2><p>Tem coisa que parece acaso até a gente perceber que virou parte da vida.</p><button class="babi-secreto" id="babi-secreto" type="button">🏐 Um segredo do nosso vôlei</button></div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="reveal" id="polaroids">
+      <div class="section-heading"><span>03 / instantes guardados</span><h2>Nosso mural de lembranças</h2><p>Toque em cada fotografia. O verso guarda um pedacinho do que ela significa.</p></div>
+      <div class="polaroid-grid" id="polaroid-grid"></div>
+      <p class="nota-fotos">As datas são aproximadas quando o dia exato não foi registrado. O importante é a lembrança. ♥</p>
+    </section>
+
+    <section class="reveal" id="fotos-antigas">
+      <div class="section-heading"><span>04 / nossos capítulos em sequência</span><h2>Um pequeno filme da gente</h2><p>Deslize para os lados como quem folheia um álbum.</p></div>
+      <div class="carousel" id="capitulos"></div>
+      <div class="carousel mini" id="cliques"></div>
+    </section>
+
+    <section class="reveal" id="cartas-sec">
+      <div class="section-heading"><span>05 / palavras que ficam</span><h2>Cartas para quando precisar</h2><p>Abra uma de cada vez. Não existe prazo para ler carinho.</p></div>
+      <div id="cartas"></div>
+      <div class="card motivos">
+        <p class="script" id="motivo" aria-live="polite">Motivos pelos quais eu te amo</p>
+        <button class="btn" id="sortear" type="button">Revelar um motivo</button>
+      </div>
+    </section>
+
+    <section class="reveal" id="palavras">
+      <div class="section-heading"><span>06 / para todos os dias</span><h2>Palavras para você</h2><p>Para os dias leves e também para aqueles que pedem um abraço mais demorado.</p></div>
+      <div class="card frases">
+        <div class="abas"><button class="btn ativa" data-aba="amor" type="button">♥ Amor</button><button class="btn" data-aba="forca" type="button">✦ Força</button></div>
+        <p class="script" id="frase-texto" aria-live="polite"></p>
+        <button class="btn" id="outra-frase" type="button">Outra frase</button>
+      </div>
+      <h3 class="sub">Minhas promessas</h3>
+      <ol class="promessas" id="promessas"></ol>
+    </section>
+
+    <section class="reveal" id="musicas">
+      <div class="section-heading"><span>07 / trilha sonora</span><h2>Músicas que me lembram você</h2><p>Algumas canções têm o nosso nome, mesmo sem saber.</p></div>
+      <ul class="playlist" id="playlist"></ul>
+      <p class="nota-audio">Os links abrem a busca da música no serviço escolhido. Para ouvir uma faixa diretamente aqui, adicione o MP3 correspondente à pasta <code>assets/audio/</code>.</p>
+    </section>
+
+    <section class="reveal" id="surpresas">
+      <div class="section-heading"><span>08 / pequenos segredos</span><h2>Uma surpresa de cada vez</h2><p>Porque amor também é criar motivos para sorrir sem esperar por uma data.</p></div>
+      <div class="surpresa-layout">
+        <article class="surpresa-card raspadinha-card">
+          <span class="mini-eyebrow">um segredo escondido</span><h3>Raspe para revelar</h3>
+          <p>Use o dedo ou o mouse. Tem uma mensagem esperando por você.</p>
+          <div class="raspadinha-wrap"><div class="mensagem-raspadinha" id="mensagem-raspadinha"></div><canvas id="raspadinha" aria-label="Raspe esta cobertura para revelar a mensagem"></canvas></div>
+          <small id="raspadinha-status" aria-live="polite">Raspe mais de 60% para revelar tudo.</small>
+          <button class="link-reset" id="raspadinha-reset" type="button">Esconder novamente</button>
+        </article>
+        <article class="surpresa-card envelope-card">
+          <span class="mini-eyebrow">uma carta só sua</span><h3>Uma carta em envelope</h3>
+          <p>Tem palavras que merecem ser abertas com cuidado.</p>
+          <button class="envelope" id="abrir-envelope" type="button" aria-expanded="false" aria-controls="carta-principal">
+            <span class="envelope-flap"></span><span class="envelope-papel">Para Renatta, com amor</span><span class="envelope-lacre">♥</span>
+          </button>
+          <div class="carta-principal" id="carta-principal" hidden>
+            <p id="texto-carta-principal"></p><p class="assinatura script">Com todo o meu amor,<br>Gabriel</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal" id="abra-quando">
+      <div class="section-heading"><span>09 / um abraço em forma de palavras</span><h2>Abra quando...</h2><p>Se eu não puder estar ao seu lado na hora, que estas palavras façam companhia.</p></div>
+      <div class="capsulas-grid" id="capsulas-grid"></div>
+    </section>
+
+    <section class="reveal" id="quiz-vales">
+      <div class="section-heading"><span>10 / você lembra?</span><h2>O nosso quiz</h2><p>Seis perguntinhas sobre algumas das nossas histórias. Sem pressão: é só diversão.</p></div>
+      <div class="quiz card" id="quiz">
+        <div class="quiz-topo"><span id="quiz-progresso">PERGUNTA 1 DE 6</span><span id="quiz-pontos">0 pontos</span></div>
+        <div class="quiz-conteudo" id="quiz-conteudo"></div>
+        <div class="quiz-acoes"><button class="btn" id="quiz-reiniciar" type="button" hidden>Jogar novamente</button><button class="btn btn-dourado" id="quiz-proxima" type="button" disabled>Próxima pergunta</button></div>
+      </div>
+      <div class="section-heading vales-heading"><span>11 / pequenos combinados</span><h2>Caixa de vales românticos</h2><p>Resgate quando quiser. O carinho não tem data de validade.</p></div>
+      <div class="vales-grid" id="vales-grid"></div>
+    </section>
+
+    <section class="reveal" id="cinema">
+      <div class="section-heading"><span>12 / nossa sessão particular</span><h2>Cinema, games &amp; caos</h2><p>Uma lista de mundos que já visitamos juntos — e outros que ainda vamos explorar.</p></div>
+      <div class="cinema-grid" id="cinema-grid"></div>
+    </section>
+
+    <section class="reveal final">
+      <div class="final-ornamento" aria-hidden="true">✦</div>
+      <p class="eyebrow">e a história continua</p>
+      <h2>Até onde a vida levar, que seja de mãos dadas.</h2>
+      <button class="btn btn-dourado" id="surpresa" type="button">Tenho mais uma coisa para te dizer ♥</button>
+      <p class="script" id="final" aria-live="polite"></p>
+      <p class="final-data">Gabriel &amp; Renatta · sempre em construção</p>
+    </section>
+  </main>
+
+  <button class="vinil-player" id="player-vinil" type="button" aria-label="Tocar música ambiente" aria-pressed="false">
+    <span class="vinil-disco"><i></i></span><span class="vinil-label">♫</span>
+  </button>
+  <div class="player-painel" id="painel-player" aria-live="polite">
+    <div class="player-info"><strong id="player-titulo">Nossa canção</strong><span id="player-legenda">A música que me faz lembrar de você.</span><span class="player-status" id="player-status">Adicione assets/audio/musica.mp3 e configure js/config.js.</span></div>
+    <div class="player-controles"><button class="btn btn-mini" id="player-play" type="button">▶ Tocar</button><button class="btn btn-mini" id="player-fechar" type="button" aria-label="Fechar painel do player">×</button></div>
+    <input id="player-progresso" class="player-progresso" type="range" min="0" max="100" value="0" aria-label="Progresso da música" disabled>
+  </div>
+  <audio id="audio-ambiente" preload="metadata" loop></audio>
+
+  <dialog id="lightbox" class="modal modal-foto"><button class="modal-fechar" type="button" aria-label="Fechar">×</button><img alt=""><p></p></dialog>
+  <dialog id="modal-capsula" class="modal modal-capsula"><button class="modal-fechar" type="button" aria-label="Fechar">×</button><span class="modal-selo">♥</span><p class="eyebrow">uma mensagem para você</p><h2 id="modal-titulo"></h2><p id="modal-mensagem"></p><span class="script">Com amor, Gabriel</span></dialog>
+  <dialog id="modal-segredo" class="modal modal-segredo"><button class="modal-fechar" type="button" aria-label="Fechar">×</button><span class="modal-selo">✦</span><p class="eyebrow">você encontrou</p><h2 id="modal-segredo-titulo">Um segredo do nosso universo</h2><p id="texto-segredo"></p><span class="script">Guarde esse pedacinho da gente.</span></dialog>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/timers.js"></script>
+  <script src="./js/carousel.js"></script>
+  <script src="./js/interactions.js"></script>
+  <script src="./js/extras.js"></script>
+  <script src="./js/story.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

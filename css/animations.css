@@ -1,0 +1,24 @@
+/* Luzes de fada, entradas, stories e corações */
+#luzes { position: fixed; inset: 0; pointer-events: none; }
+#luzes span {
+  position: absolute; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--ouro); box-shadow: 0 0 14px 4px #e8b86d77;
+  animation: flutuar 6s ease-in-out infinite alternate;
+}
+@keyframes flutuar { from { opacity: .1; } to { opacity: .75; transform: translateY(-28px); } }
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s; }
+.js .reveal.on { opacity: 1; transform: none; }
+.surge, details[open] p { animation: surgir .6s both; }
+@keyframes surgir { from { opacity: 0; transform: translateY(10px); } }
+.barras .ativa i { animation: encher 5s linear forwards; }
+.pausado .barras i { animation-play-state: paused; }
+@keyframes encher { to { width: 100%; } }
+.coracao { position: fixed; top: -48px; z-index: 9; pointer-events: none; animation: cair 5s linear forwards; }
+@keyframes cair { to { transform: translateY(115vh) rotate(300deg); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #luzes span, .surge, details[open] p { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .barras .ativa i { animation: none; width: 100%; }
+  .coracao { display: none; }
+}
